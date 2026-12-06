@@ -28,7 +28,7 @@ RUN apk add --no-cache \
     g++ \
     nano
 
-RUN pipx install pipenv poetry
+RUN pipx install pipenv poetry uv
 
 ENV PYENV_ROOT="/root/.pyenv"
 ENV PATH="/root/.local/bin:${PYENV_ROOT}/shims:${PYENV_ROOT}/bin:${PATH}"

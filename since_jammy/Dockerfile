@@ -49,8 +49,7 @@ RUN apt-get update && \
     apt-get autoclean && \
     rm -r /var/lib/apt/lists/*
 
-RUN pipx install pipenv && \
-    pipx install poetry
+RUN pipx install pipenv poetry uv
 
 ENV PYENV_ROOT="/root/.pyenv"
 ENV PATH="/root/.local/bin:${PYENV_ROOT}/shims:${PYENV_ROOT}/bin:${PATH}"
